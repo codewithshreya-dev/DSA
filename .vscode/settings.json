@@ -1,0 +1,12 @@
+{
+  // Turn off AI inline suggestions (grey ghost text) — Copilot etc.
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false },
+
+  // Turn off IntelliSense auto-popup (press Ctrl+Space to show it manually)
+  "editor.quickSuggestions": { "other": false, "comments": false, "strings": false },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.parameterHints.enabled": false,
+  "editor.wordBasedSuggestions": "off"
+}

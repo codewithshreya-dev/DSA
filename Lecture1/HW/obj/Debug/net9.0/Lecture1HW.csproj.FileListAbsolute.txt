@@ -1,0 +1,14 @@
+D:\DSA\Lecture1\HW\bin\Debug\net9.0\Lecture1HW.exe
+D:\DSA\Lecture1\HW\bin\Debug\net9.0\Lecture1HW.deps.json
+D:\DSA\Lecture1\HW\bin\Debug\net9.0\Lecture1HW.runtimeconfig.json
+D:\DSA\Lecture1\HW\bin\Debug\net9.0\Lecture1HW.dll
+D:\DSA\Lecture1\HW\bin\Debug\net9.0\Lecture1HW.pdb
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.GeneratedMSBuildEditorConfig.editorconfig
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.AssemblyInfoInputs.cache
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.AssemblyInfo.cs
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.csproj.CoreCompileInputs.cache
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.dll
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\refint\Lecture1HW.dll
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.pdb
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\Lecture1HW.genruntimeconfig.cache
+D:\DSA\Lecture1\HW\obj\Debug\net9.0\ref\Lecture1HW.dll
